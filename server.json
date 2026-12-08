@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.fruitionservices/mcp",
+  "name": "io.fruitionservices/fruition",
   "title": "Fruition Services",
   "description": "Fruition Services, software implementation and AI consultancy: services, platforms, case studies.",
   "repository": {
