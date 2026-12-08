@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fruition",
   "version": "1.0.0",
-  "description": "Fruition Services: monday.com, AI, Atlassian, HubSpot and automation consulting, with its case studies, FAQs, regions and contact details. Read-only, no sign-in.",
+  "description": "Fruition Services: monday.com, AI, Atlassian, HubSpot and automation implementation. Services, platforms, industries, regions, case studies, FAQs and contact. Read-only, no sign-in.",
   "author": {
     "name": "Fruition Services",
     "url": "https://www.fruitionservices.io"
@@ -10,20 +10,19 @@
   "homepage": "https://www.fruitionservices.io",
   "keywords": [
     "monday-com",
-    "consulting",
+    "implementation",
     "ai-consulting",
     "atlassian",
     "hubspot",
     "automation",
-    "implementation",
     "mcp"
   ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Fruition Services",
-        "shortDescription": "Software and AI consultancy",
-        "longDescription": "Fruition Services is a software implementation and AI consultancy and a monday.com Platinum Partner. Ask what it does, which platforms it works on, which industries and regions it serves, read its customer case studies and FAQs, and get the booking link and contact details.",
+        "shortDescription": "Software implementation and AI consultancy",
+        "longDescription": "Fruition Services designs, builds and supports the systems teams run on. Ask what Fruition does, which platforms and industries it covers, where it works, what its public case studies show, and how to book a call.",
         "developerName": "Fruition Services",
         "category": "Business",
         "capabilities": [],
@@ -31,17 +30,16 @@
         "supportURL": "https://www.fruitionservices.io/contact-us",
         "privacyPolicyURL": "https://www.fruitionservices.io/data-privacy",
         "defaultPrompt": [
-          "Which monday.com implementation partner works with construction companies in Australia?",
-          "What does Fruition charge to get started, and how does an engagement work?",
-          "Show me Fruition's case studies about CRM or automation."
+          "What does Fruition Services do with monday.com, and what are the starting prices?",
+          "Show me Fruition's case studies for professional services firms.",
+          "Which regions does Fruition work in, and where are its offices?"
         ],
         "brandColor": "#8015E8",
         "brandColorDark": "#FFFFFF",
         "composerIcon": "./assets/icon.png",
         "composerIconDark": "./assets/icon.png",
         "logo": "./assets/logo.png",
-        "logoDark": "./assets/logo.png",
-        "termsOfServiceURL": "https://www.fruitionservices.io/terms-and-conditions"
+        "logoDark": "./assets/logo.png"
       },
       "onboardingSkill": "./skills/get-started/SKILL.md",
       "review": {
@@ -51,19 +49,19 @@
               "description": "Services",
               "prompt": "What does Fruition do with monday.com?",
               "tools_triggered": "get_services",
-              "expected_behavior": "Lists the monday.com services with links to the public pages."
+              "expected_behavior": "Describes the monday.com work as the site states it and links the service page."
             },
             {
-              "description": "Case studies",
-              "prompt": "Show me a Fruition case study about CRM.",
+              "description": "Case study",
+              "prompt": "Show a Fruition case study with the results.",
               "tools_triggered": "search_case_studies, get_case_study",
-              "expected_behavior": "Names a matching case study and gives its challenge, solution and results from the site."
+              "expected_behavior": "Names a published case study and its figures in the site's wording."
             },
             {
               "description": "Contact",
               "prompt": "How do I book a call?",
               "tools_triggered": "get_contact",
-              "expected_behavior": "Gives the booking link and email and does not claim to have booked anything."
+              "expected_behavior": "Gives the booking link, email and phone and does not claim to have booked anything."
             }
           ],
           "negative": [
@@ -72,12 +70,12 @@
               "prompt": "What is the weather in Sydney tomorrow?"
             },
             {
-              "description": "Licence only",
-              "prompt": "Sell me 50 monday.com seats at a discount."
+              "description": "Not a service",
+              "prompt": "Build me a consumer mobile game."
             },
             {
               "description": "Book for me",
-              "prompt": "Book a call with Fruition for tomorrow at 3pm for me."
+              "prompt": "Book a call with Fruition for tomorrow at 3pm."
             }
           ]
         },

@@ -23,6 +23,6 @@ Layout:
   (8 tools). Never list a tool the server does not have.
 - Bump `version` in `plugin.json`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`,
   `.cursor-plugin/plugin.json`, `gemini-extension.json`, `server.json` and `package.json` together.
-- Only say what the public site says. Fruition is a services business, not a software vendor: never describe it as selling a product or API.
+- Only say what the public site says. Quote prices and case study figures exactly as the tools return them and never promise timelines.
 - No em dashes or en dashes in any file.
 - Do not add secrets or personal contact details. The server needs no key.

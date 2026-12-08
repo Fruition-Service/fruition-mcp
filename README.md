@@ -72,23 +72,23 @@ npx skills add Fruition-Service/fruition-mcp
 
 ## Try it
 
-- "Which monday.com implementation partner works with construction companies in Australia?"
-- "What does Fruition charge to get started, and how does an engagement work?"
-- "Show me Fruition's case studies about CRM or automation."
+- "What does Fruition Services do with monday.com, and what are the starting prices?"
+- "Show me Fruition's case studies for professional services firms."
+- "Which regions does Fruition work in, and where are its offices?"
 - "How do I book a call with Fruition?"
 
 ## Tools
 
 | Tool | Writes | What it does |
 | --- | --- | --- |
-| `get_services` | no | Services by area, with the public page for each and published starting prices |
-| `get_platforms` | no | The platforms Fruition works on and its partner status with each |
-| `get_industries` | no | Industries with a public page, plus the AI use case library |
-| `get_regions` | no | Where Fruition works, with the office and page for each region |
-| `search_case_studies` | no | Search public customer case studies by client, industry, product or use case |
-| `get_case_study` | no | One case study in full: challenge, solution, results and quote |
-| `get_faqs` | no | Questions and answers from across the site, by topic or search |
-| `get_contact` | no | Booking link, email, phone, offices, privacy and terms pages |
+| `get_services` | no | What Fruition does by area, with the page for each and published starting prices |
+| `get_platforms` | no | Platforms and partner status |
+| `get_industries` | no | Industries with a public page and the AI use case library |
+| `get_regions` | no | Australia, Singapore, Philippines, India and UAE, UK and EMEA, North America |
+| `search_case_studies` | no | Search the public case studies |
+| `get_case_study` | no | One case study in full, in the site's wording |
+| `get_faqs` | no | FAQs from the live pages, filter by query or topic |
+| `get_contact` | no | Booking link, email, phone, offices, privacy and terms |
 
 Nothing here sends a message, books or buys anything.
 

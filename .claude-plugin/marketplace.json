@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "fruition",
-  "description": "Fruition Services: monday.com, AI, Atlassian, HubSpot and automation consulting, with its case studies, FAQs, regions and contact details. Read-only, no sign-in.",
+  "description": "Fruition Services: monday.com, AI, Atlassian, HubSpot and automation implementation. Services, platforms, industries, regions, case studies, FAQs and contact. Read-only, no sign-in.",
   "owner": {
     "name": "Fruition Services"
   },
@@ -9,7 +9,7 @@
     {
       "name": "fruition",
       "source": "./",
-      "description": "Fruition Services: monday.com, AI, Atlassian, HubSpot and automation consulting, with its case studies, FAQs, regions and contact details. Read-only, no sign-in.",
+      "description": "Fruition Services: monday.com, AI, Atlassian, HubSpot and automation implementation. Services, platforms, industries, regions, case studies, FAQs and contact. Read-only, no sign-in.",
       "version": "1.0.0",
       "author": {
         "name": "Fruition Services"
@@ -20,12 +20,11 @@
       "category": "business",
       "keywords": [
         "monday-com",
-        "consulting",
+        "implementation",
         "ai-consulting",
         "atlassian",
         "hubspot",
         "automation",
-        "implementation",
         "mcp"
       ]
     }
