@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.fruitionservices/fruition",
+  "title": "Fruition Services",
+  "description": "Fruition Services, monday.com Platinum Partner: services, platforms, industries, case studies, FAQs.",
+  "repository": {
+    "url": "https://github.com/Fruition-Service/fruition-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://www.fruitionservices.io",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.fruitionservices.io/api/mcp"
+    }
+  ]
+}

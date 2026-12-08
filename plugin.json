@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fruition",
+  "version": "1.0.0",
+  "description": "Fruition Services: monday.com, AI, Atlassian, HubSpot and automation consulting, with its case studies, FAQs, regions and contact details. Read-only, no sign-in.",
+  "author": {
+    "name": "Fruition Services",
+    "url": "https://www.fruitionservices.io"
+  },
+  "homepage": "https://www.fruitionservices.io",
+  "repository": "https://github.com/Fruition-Service/fruition-mcp",
+  "license": "MIT",
+  "keywords": [
+    "monday-com",
+    "consulting",
+    "ai-consulting",
+    "atlassian",
+    "hubspot",
+    "automation",
+    "implementation",
+    "mcp"
+  ]
+}

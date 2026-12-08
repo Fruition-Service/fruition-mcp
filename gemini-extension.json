@@ -1,0 +1,11 @@
+{
+  "name": "fruition",
+  "version": "1.0.0",
+  "description": "Fruition Services: monday.com, AI, Atlassian, HubSpot and automation consulting, with its case studies, FAQs, regions and contact details. Read-only, no sign-in.",
+  "mcpServers": {
+    "fruition": {
+      "httpUrl": "https://www.fruitionservices.io/api/mcp"
+    }
+  },
+  "contextFileName": "skills/fruition/SKILL.md"
+}

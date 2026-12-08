@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fruition": {
+      "type": "http",
+      "url": "https://www.fruitionservices.io/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Fruition Services",
+      "description": "Find out what Fruition Services can do with Fruition Services. Use when someone asks about monday.com implementation, a monday.com partner, Atlassian, HubSpot, AI consulting, automation or integration",
+      "skills": [
+        "fruition"
+      ]
+    }
+  ]
+}
