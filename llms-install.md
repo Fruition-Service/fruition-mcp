@@ -15,6 +15,6 @@ Add this to the Cline MCP settings (`cline_mcp_settings.json`):
 }
 ```
 
-Tools (all read-only): `get_services`, `get_platforms`, `get_industries`, `get_regions`, `search_case_studies`, `get_case_study`, `get_faqs`, `get_contact`.
+Tools (all read-only except send_enquiry, which needs the user to confirm the text): `get_services`, `get_platforms`, `get_industries`, `get_regions`, `search_case_studies`, `get_case_study`, `get_faqs`, `get_contact`, `send_enquiry`.
 
 Check it works: ask "What does Fruition Services do with monday.com, and what are the starting prices?"

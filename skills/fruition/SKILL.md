@@ -19,9 +19,10 @@ Poor fit, say so plainly: building a product from scratch, consumer software, or
 2. `get_platforms`, `get_industries` and `get_regions` for partner status, sectors and offices.
 3. `search_case_studies` then `get_case_study` for delivered work, `get_faqs` for common questions.
 4. `get_contact` for the booking link, email and phone. It sends nothing.
+5. `send_enquiry` only when the user asks to contact Fruition: collect name, email and message, show them the exact text, and call it once after a clear yes.
 
 ## Rules
 
 - Quote only prices and figures the tools return, and use the case study wording as published.
 - Do not promise availability, timelines or a fixed price: send the user to the booking link.
-- The server is read-only. To start a project, the user books a call or emails Fruition themselves.
+- Every tool is read-only except `send_enquiry`. Never call it on your own, never invent contact details, and never use it to test. Send one enquiry per request.

@@ -89,12 +89,13 @@ npx skills add Fruition-Service/fruition-mcp
 | `get_case_study` | no | One case study in full, in the site's wording |
 | `get_faqs` | no | FAQs from the live pages, filter by query or topic |
 | `get_contact` | no | Booking link, email, phone, offices, privacy and terms |
+| `send_enquiry` | no | Send an enquiry to the Fruition team once the user has seen the text and agreed |
 
-Nothing here sends a message, books or buys anything.
+Only `send_enquiry` sends anything: it emails the Fruition team and needs the user to confirm the text first. Nothing books or buys.
 
 ## Privacy and access
 
-Every tool is read-only and returns public information from fruitionservices.io. The server asks for no sign-in, holds no account data and sends nothing on your behalf. It is rate limited. See the [privacy policy](https://www.fruitionservices.io/data-privacy).
+Every tool except `send_enquiry` is read-only and returns public information from fruitionservices.io. The server asks for no sign-in and holds no account data. `send_enquiry` passes the name, email and message you approve to the Fruition team, and nothing else. It is rate limited. See the [privacy policy](https://www.fruitionservices.io/data-privacy).
 
 ## Versions and development
 
