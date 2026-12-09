@@ -20,7 +20,7 @@ Layout:
 ## Rules for changes here
 
 - The server's tools are the source of truth. Before editing a manifest, call `tools/list` on `https://www.fruitionservices.io/api/mcp`
-  (9 tools). Never list a tool the server does not have.
+  (11 tools). Never list a tool the server does not have.
 - Bump `version` in `plugin.json`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`,
   `.cursor-plugin/plugin.json`, `gemini-extension.json`, `server.json` and `package.json` together.
 - Only say what the public site says. Quote prices and case study figures exactly as the tools return them and never promise timelines.

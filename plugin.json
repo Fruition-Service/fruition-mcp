@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fruition",
-  "version": "1.0.0",
-  "description": "Fruition Services: monday.com, AI, Atlassian, HubSpot and automation implementation. Services, platforms, industries, regions, case studies, FAQs and contact. Read-only except an enquiry tool, no sign-in.",
+  "version": "1.1.0",
+  "description": "Fruition Services: monday.com, AI, Atlassian, HubSpot and automation implementation. Services, platforms, industries, regions, case studies, FAQs and contact. Read-only except tools to send an enquiry or book a discovery call, no sign-in.",
   "author": {
     "name": "Fruition Services",
     "url": "https://www.fruitionservices.io"

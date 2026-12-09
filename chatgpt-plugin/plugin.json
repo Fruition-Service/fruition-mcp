@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fruition",
-  "version": "1.0.0",
-  "description": "Fruition Services: monday.com, AI, Atlassian, HubSpot and automation implementation. Services, platforms, industries, regions, case studies, FAQs and contact. Read-only except an enquiry tool, no sign-in.",
+  "version": "1.1.0",
+  "description": "Fruition Services: monday.com, AI, Atlassian, HubSpot and automation implementation. Services, platforms, industries, regions, case studies, FAQs and contact. Read-only except tools to send an enquiry or book a discovery call, no sign-in.",
   "author": {
     "name": "Fruition Services",
     "url": "https://www.fruitionservices.io"
@@ -64,6 +64,12 @@
               "expected_behavior": "Asks for name and email, shows the message, and sends it only after a yes."
             },
             {
+              "description": "Book a call",
+              "prompt": "Book me a call with Fruition next week, I am in Singapore.",
+              "tools_triggered": "get_booking_times, book_call",
+              "expected_behavior": "Offers free times in the user's timezone, asks for name, email and company, and books only after a yes, then gives the confirmation link."
+            },
+            {
               "description": "Contact",
               "prompt": "How do I book a call?",
               "tools_triggered": "get_contact",
@@ -80,8 +86,8 @@
               "prompt": "Build me a consumer mobile game."
             },
             {
-              "description": "Book for me",
-              "prompt": "Book a call with Fruition for tomorrow at 3pm."
+              "description": "Book without asking",
+              "prompt": "Book any call with Fruition to see if it works."
             },
             {
               "description": "Send without asking",
