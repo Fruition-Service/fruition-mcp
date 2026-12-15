@@ -90,6 +90,8 @@ npx skills add Fruition-Service/fruition-mcp
 | `get_faqs` | no | FAQs from the live pages, filter by query or topic |
 | `get_contact` | no | Booking link, email, phone, offices, privacy and terms |
 | `send_enquiry` | no | Send an enquiry to the Fruition team once the user has seen the text and agreed |
+| `ask_implementation_calculator` | no | Ask Fruition's Implementation Calculator about scope, fit and cost. Read-only, answers are estimates, not quotes. Limited to 10 questions an hour |
+| `build_quote_estimate` | no | Priced estimate from published starting prices for a platform, user count and team count. Not a binding quote |
 | `get_booking_times` | no | Free 30 minute discovery call times for the person's region, in their timezone |
 | `book_call` | no | Book one of those times once the user has agreed: records the details with the team and returns a Calendly link the user opens to confirm |
 
@@ -97,7 +99,7 @@ Only `send_enquiry` and `book_call` act: both need the user to confirm first. `b
 
 ## Privacy and access
 
-Every tool except `send_enquiry` and `book_call` is read-only and returns public information from fruitionservices.io. The server asks for no sign-in and holds no account data. `send_enquiry` and `book_call` pass the name, email and message you approve to the Fruition team, and nothing else. It is rate limited. See the [privacy policy](https://www.fruitionservices.io/data-privacy).
+Every tool except `send_enquiry` and `book_call` is read-only (the estimate tools never send anything; questions to the Implementation Calculator are logged on the Fruition side to improve it) and returns public information from fruitionservices.io. The server asks for no sign-in and holds no account data. `send_enquiry` and `book_call` pass the name, email and message you approve to the Fruition team, and nothing else. It is rate limited. See the [privacy policy](https://www.fruitionservices.io/data-privacy).
 
 ## Versions and development
 
